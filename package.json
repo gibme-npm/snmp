@@ -52,5 +52,8 @@
   "dependencies": {
     "@types/snmp-native": "^1.2.5",
     "snmp-native": "^1.2.0"
+  },
+  "resolutions": {
+    "minimatch": "^11.0.8"
   }
 }
